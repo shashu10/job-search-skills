@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "job-search-skills",
-  "version": "0.3.5",
-  "description": "Automate job search, application form filling, referral requests, interview preparation and offer negotiation with your AI agent. You confirm submissions and sends.",
+  "version": "0.4.0",
+  "description": "Refine a job search, reuse verified answers, prepare applications and referrals, practice interviews and compare offers. Review each message before sending.",
   "repository": "https://github.com/shashu10/job-search-skills",
   "license": "MIT",
   "extensions": {

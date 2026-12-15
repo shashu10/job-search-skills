@@ -1,6 +1,6 @@
 interface:
   display_name: "Find and Apply to Jobs"
-  short_description: "Find worthwhile jobs and apply after confirmation"
-  default_prompt: "Use $job-research to find jobs worth applying for, and apply after my confirmation."
+  short_description: "Rank openings and refine the shortlist from feedback"
+  default_prompt: "Use $job-research to show me close matches and an optional stretch role, explain the gaps and wait for my confirmation before applying."
 policy:
   allow_implicit_invocation: true

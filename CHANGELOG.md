@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0 — unreleased
+
+- Keep the ten skill names. Map existing workspaces in place and support changes to role, level, timing and other preferences.
+- Separate recommendation ratings from pursue, pass, hold and permission decisions. Offer optional shorter previews independently for roles, resumes, people and routine answers.
+- Reuse scoped answers, surface only new requirements and preserve the evidence behind each resume revision.
+- **Changed sending behavior.** Scheduled outreach prepares drafts only. Each interactive send needs an exact, unused approval. Review old host jobs separately when upgrading.
+- Plan across interviews using one time budget, carry corrections into practice and prepare short briefs for human reviewers.
+- Rehearse salary conversations with the evidence available and compare payment and vesting dates alongside work and life priorities.
+
 ## 0.3.5 — 2026-10-25
 
 - Connect job listings to LinkedIn and X hiring posts, team-growth and new-office announcements; draft relevant replies or DMs and send within confirmed scope.

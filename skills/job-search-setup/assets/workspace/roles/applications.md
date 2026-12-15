@@ -9,6 +9,13 @@ No roles recorded yet. Follow [recordkeeping](../references/recordkeeping.md). S
 
 Use **unreviewed**, **pursue**, **pass** or **hold** for the candidate decision; recommendations are not candidate decisions. A pursue decision records interest, not submission or messaging authority. Link the actual grant when one already covers the next action. When a role moves to a section below, retain its decision and proposed route in its role history instead of maintaining two current-stage rows.
 
+### Recommendation quality
+
+Keep [feedback](../references/reviews.md) in the role’s history when moving it. Use the original batch and role ID to interpret feedback. Omit unreviewed rows. A near-miss audit has its own label and stays outside the recommendation count.
+
+| Date / batch / role ID | Scope / brief revision | Useful, missed or skipped | Reason / correction / scope |
+|---|---|---|---|
+
 ## Pending preparation / application work
 
 | Employer / exact role / ID / location | Role source | Authorization / scope | Blocker / next action |

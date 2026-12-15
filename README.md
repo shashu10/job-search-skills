@@ -1,64 +1,57 @@
 # Job Search Workflows
 
-**Automate your job search with your AI agent.** Find suitable roles, fill application forms, request referrals, prepare interview material and negotiate offers. You confirm before applications or messages are sent.
+Use the AI agent you already have to find roles, tailor a resume, prepare for interviews and compare offers. Keep your search in a private folder. Change your mind without starting over.
 
-**Good inputs matter:** your work history, trusted feedback, personal contacts and study material make these skills more useful.
+## Get started
 
-## Install
-
-Paste this into an agent that supports installing skills from GitHub:
+Ask an agent that supports installing skills from GitHub to do the following.
 
 ```text
 Install all the job-search skills from https://github.com/shashu10/job-search-skills
 ```
 
-Then ask:
+Then try this request.
 
-> Set up my job search. Start with my resume, ask what roles and locations I want,
-> and keep my records in a private folder. Handle the setup for me.
+> Start with my resume. Ask what work I want, what would make an offer worthwhile and how much time I have. Save a short brief in a private folder. Show me five relevant openings, including one stretch role if it makes sense. Wait for me to choose.
 
-Already have a job-search folder? Ask the agent to use it. To try the workflow first:
+You can also supply job descriptions or try the [fictional walkthrough](examples/walkthrough.md) with no accounts connected. For an existing search, ask the agent to **upgrade my workspace in place, preserve my records and flag any old jobs that might send messages**. Updating these files cannot stop an existing scheduler. See [upgrading](skills/job-search-setup/references/upgrade.md).
 
-> Show me how this works with a fictional candidate.
-
-![Job Search Workflows: work history and peer feedback support resume tailoring. Find and Apply to Jobs and Find and Request Referrals act after your confirmation. Interview Coach supports practice, and Offer Negotiator supports your decision. Both coaches are available anytime.](docs/assets/job-search-workflow.png)
+![Job search workflow from career evidence and opportunities through applications, referrals, practice and offers.](docs/assets/job-search-workflow.png)
 
 [Editable SVG](docs/assets/job-search-workflow.svg)
 
 ## Find and Apply to Jobs
 
-**Try asking**
+> Number 2 is a good fit, but put it on hold. For the next two weeks, include team lead roles. Keep my travel limit.
 
-> Find jobs worth applying for, and apply after my confirmation.
+The agent saves each decision separately, explains why the next shortlist changed and can undo a preference. Ask it to show a role it filtered out. Review a tailored resume against your master, including what changed and which claims need evidence.
 
-**What you get:** A shortlist with fit, gaps and eligibility checks. You choose which jobs to apply to. After confirmation, the agent selects or tailors your resume, uses browser/computer-use tools to fill forms, uploads materials, submits and records the receipt or blocker.
+Confirm an application or set a bounded portal submission rule. The agent reuses covered answers, asks only about missing details and checks for a receipt. For example, an answer about a relative’s current employment does not settle a question about past shareholdings. Personal certifications stay with you.
 
 ## Find and Request Referrals
 
-**Try asking**
+> Check my former teams and the contacts I’ve shared. Find a relevant introduction for each role. Adapt my template and leave the drafts for review.
 
-> Find referrals for the jobs I've applied to. Start with people I know, draft the requests, and send after my confirmation.
-
-**What you get:** Contacts and draft replies or DMs, starting with people you know and people promoting the role on LinkedIn or X. After confirmation, the agent sends and tracks requests.
+A former employer can prompt you to recall people outside LinkedIn. The agent distinguishes confirmed relationships from possible introductions. Choose **Edit**, **Wait** or **Approve this message**. Approval covers one exact message, including the account, audience and attachments. Changed drafts need a new decision. Scheduled outreach stops at drafts.
 
 ## Ask Interview Coach
 
-> Coach me on system design. Ask one question and let me answer before hints.
+> I have four hours total for a design round and a customer demo. Use my study material. Give me a short plan and let me try the first exercise independently.
 
-Review code, reuse and strengthen project stories, learn a concept or run a mock. Use your study material and preparation budget. Track independent work, feedback and retries.
+Use trusted lessons, practice under the actual round’s rules and turn feedback into the next exercise. Ask for a brief you can share with a peer or coach. You can practice without a scheduled interview.
 
 ## Ask Offer Negotiator
 
-> A recruiter asked my salary expectations. Help me answer and rehearse their pushback.
+> Help me rehearse a counter and ask for time. Compare cash and shares I would actually vest at 12 and 24 months. Show what could change my decision.
 
-Discuss compensation before an offer, compare potential packages or negotiate actual terms. Separate cash from uncertain equity. Weigh the work, team, location and costs alongside pay. **The decision stays yours.**
+Distinguish salary benchmarks, recruiter estimates and actual offers. Compare working conditions and growth alongside compensation. You decide what to ask for and whether to accept.
 
-## Keep the context
+## Decide how much to review
 
-Ask **“What needs my attention?”** for the next useful action. With access to your messages, the agent can reconcile recruiter replies. Request recurring checks when you want them.
+Rate suggestions with 👍, 👎 or plain language. “Good match” and “apply” are separate decisions. The agent can offer shorter previews for one task at a time after enough reviews. You can decline, restore full review or correct a single item. [Review rules and pilot thresholds](skills/job-search-setup/assets/workspace/references/reviews.md)
 
-Your experience, preferences, applications and conversations stay in a private folder outside this repo. Your chosen AI provider still processes the information you share. You decide what the agent can apply to or send.
+Ask **“What needs my attention?”** for deadlines, decisions and the next useful action. Reconcile replies from supplied excerpts or an authorized inbox. Request recurring work only if your agent has a scheduler.
 
-Browser, email and scheduling support depend on your agent. The optional dashboard is still planned.
+Your AI provider may process information you share. These skills give the agent instructions. Your host controls actual access to email, browsers and other tools. For manual sending only, keep send tools disabled. The package requires no new service, MCP server or telemetry.
 
-[Download](https://github.com/shashu10/job-search-skills/releases/latest) · [Short example](examples/walkthrough.md) · [Agent reference](docs/agent-reference.md) · [Validation](docs/VALIDATION.md) · [Contribute](CONTRIBUTING.md) · [MIT license](LICENSE)
+[Releases](https://github.com/shashu10/job-search-skills/releases) · [Skill map](docs/agent-reference.md) · [Validation](docs/VALIDATION.md) · [Contribute](CONTRIBUTING.md) · [MIT license](LICENSE)

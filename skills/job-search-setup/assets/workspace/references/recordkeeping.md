@@ -38,6 +38,8 @@ For outreach, retain relationship type, channel, origin, request intent and intr
 
 Keep exact role/batch and contact authorizations with their records: user's instruction, date, scope, disclosed exceptions and later pauses. Apply current confirmed corrections within scope. Do not transfer approval between employers, roles, locations or actions. Preserve superseded evidence as history.
 
+Keep [quality feedback](reviews.md) with each reviewed item. A rating or lighter review mode cannot change permission. An outgoing message needs the exact approved sender, destination, channel, all recipients, subject where applicable, text and attachments. A different version needs fresh approval. Record the attempt and delivery evidence or uncertainty before any retry. Scheduled outreach can prepare drafts only.
+
 ## Reviews and maintenance
 
 Reconcile mutually exclusive current-status counts before reporting totals. Analyze cohorts by actual submission date where known, label unknown/report-only dates, and state an as-of date. Unresolved recent applications are not failures. Distinguish role-level and company-level counts and avoid adding company totals across lanes without deduplication. Report sample sizes and source-attribution uncertainty.

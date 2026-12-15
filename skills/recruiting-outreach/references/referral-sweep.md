@@ -16,7 +16,9 @@ Honor explicit source choices. Otherwise work from known relationships toward pu
 2. Existing network connections and past recruiter conversations, using available authorized tools, sessions or user-provided exports. A first-degree connection proves platform connection status, not acquaintance, willingness to refer or hiring authority. An old affiliation needs a current check.
 3. Relevant public people and hiring posts on LinkedIn, X, employer sites and appropriate communities. Prefer demonstrated relevance to the role/team/location over a prominent title or large follower count. Public discovery is not a claim to a warm introduction.
 
-Do not require every platform if a useful route is already established. Record what was searched, blocked or unavailable. Missing access to private connections means that source is unchecked, not that no connection exists. Do not create accounts, export an entire address book, purchase contact information or upload private contact lists as a side effect of this research. Read the minimum relevant contact details through available authorized access.
+Use the candidate’s history to prompt recall. For instance, “You worked on payments before. Anyone from that team or its partners you’d feel comfortable approaching?” Ask once per relevant network after checking existing answers. Save only useful details and any limits, including a preference to keep a relationship private. Respect a pass. An unknown relationship stays unknown. Never describe overlapping employment as evidence that two people know each other.
+
+Stop expanding sources once there is a useful route. Record what was searched, blocked or unavailable. Missing access leaves a network unchecked. Do not create accounts, export an entire address book, purchase contact information or upload private contact lists as a side effect. Read the minimum relevant details through authorized access.
 
 ## Find people promoting the opening
 
@@ -34,4 +36,12 @@ An introduction, recruiter follow-up, context about the team or hiring-manager c
 
 For each role, return its current stage, recommended route, contact/source, relationship evidence, relevance, post-submission feasibility, existing conversation or hold, and next request. A compact table plus drafts for the strongest routes is usually enough. Avoid a contact dump; show uncertainty and explain when waiting or using an existing route is better.
 
-Keep research and drafts in the mapped private outreach record with role links. Mark drafts **not sent**. Sending requires the applicable recipient/purpose/channel grant from the main skill; research permission does not supply one. Preserve already valid grants without adding another approval ceremony. Record actual sends, replies and referral evidence immediately; application stages remain in their owning trackers.
+Keep research and drafts in the mapped private outreach record with role links. Mark drafts **unsent**. Follow [exact message review](message-review.md) before requesting approval or sending. Record actual sends, replies and referral evidence immediately. Application stages remain in their owning trackers.
+
+## Learn from contact reviews
+
+Let the candidate rate numbered suggestions in a batch or in their own words. “Useful, but wait” is positive feedback and a hold. “Wrong team” calls for a correction. Record the person, task, scope, source revision, review date, rating, correction and next decision in the existing contact record. Keep a network-level change distinct from a decision about one person. People who never reply reveal no preference signal.
+
+Follow the workspace’s review guidance where present. Otherwise use this pilot rule. Count the latest explicit useful or missed rating for each of the last ten distinct verified people reviewed for a comparable purpose and relationship type. Merge duplicate profiles without changing their original place in the window. Exclude skipped or unreviewed suggestions. At nine or more useful with no material errors, offer to combine discovery with draft preparation. Ask once per eligible scope and keep full review until the candidate opts in. Log the choice and honor reversals.
+
+In reduced review, summarize routine recommendations, surface every fifth distinct routine person across batches and show all uncertain relationships, identities or team matches. Keep the sample position and mode in mapped preferences. Return to full review if a complete window drops below threshold. An identity error or material source change stops reduced review for the affected scope. Recheck pending drafts and start fresh reviews there. Require fresh opt-in before resuming. Never conceal a message’s contents or skip approval because the candidate rated a contact highly.

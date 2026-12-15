@@ -1,4 +1,4 @@
 interface:
   display_name: "Job Search Setup"
-  short_description: "Set up a private, reusable job-search workspace"
-  default_prompt: "Use $job-search-setup to organize my job search using my existing facts and preferences."
+  short_description: "Build a search brief and revise it as priorities change"
+  default_prompt: "Use $job-search-setup to reuse my existing records, ask only what is missing and help me refine my target roles, tradeoffs and timeline."
