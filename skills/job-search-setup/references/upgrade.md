@@ -1,0 +1,9 @@
+# Upgrade a search in place
+
+Use this when mapping older instructions to the current skills. A user asking only for an assessment gets a proposed mapping without edits.
+
+1. Find the live router, profile, preferences, trackers, contacts, materials, schedules and local customizations. Resolve conflicting ownership before editing the affected record. Map what exists. Do not move private data into the package.
+2. Compare the [current router](../assets/workspace/AGENTS.md) with the existing one. Merge missing routes and current action boundaries, preserving narrower instructions and unrelated text. If a stronger local restriction applies, keep it. Retain dated superseded decisions as history.
+3. Add the [review guidance](../assets/workspace/references/reviews.md) in the private references location only if missing. Map existing equivalents instead of overwriting them. Add preference history, review settings and per-item feedback to the relevant records as used. An old submission, a pass, a contact or a prior outcome supplies no review vote. Start with full review where settings are absent.
+4. Identify broad or recurring message permissions, including old prompts in the schedule record. Treat them as insufficient for new sends. Preserve valid bounded portal application grants and exact, unused approvals for unchanged messages. An earlier approval for a superseded draft stays invalid even if the wording is restored. Scheduled outreach produces drafts only. Report any old host jobs that may still send. Inspect or change the actual scheduler only when requested through `job-search-schedule`. Editing local instructions cannot stop an independently running job.
+5. Check that a new session can find the same records, permissions, private folder protections and evidence. Report missing capabilities and any unresolved migration issues. On a repeat run reuse the mappings without adding copies or duplicate sections.

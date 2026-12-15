@@ -1,4 +1,4 @@
 interface:
   display_name: "Offer Negotiator"
-  short_description: "Discuss compensation and negotiate before or after offers"
-  default_prompt: "Use $job-offer as my Offer Negotiator to work through salary expectations, a potential package, negotiation practice or an offer decision."
+  short_description: "Compare pay, equity and career fit or rehearse a negotiation"
+  default_prompt: "Use $job-offer to check the evidence for my compensation target, weigh career fit and rehearse a request without revealing private limits."

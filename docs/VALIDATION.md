@@ -1,14 +1,32 @@
 # Validation and limits
 
-Release: v0.3.5, 25 October 2026.
+Current development version 0.4.0 · 15 December 2026. Older exercises below apply only to the versions named.
 
 ## Automated checks
 
 The package checker validates the ten-skill catalog, frontmatter, UI metadata, local routing links, blank templates and representative privacy patterns. It accepts the visually reviewed workflow PNG only at its approved path and SHA-256 digest, and rejects other unexpected file types and symlinks. To inspect an extracted release, run `python3 scripts/check_package.py --root PATH`.
 
-The 22-test unit suite covers the retained legacy initializer, existing destination preservation, public-package destination refusal, invalid catalogs, symlink boundaries, standalone setup, private links, credential patterns, personal paths, altered approved images, unapproved asset paths and SVG content restrictions. CI is configured for Python 3.10 and 3.13. The normal setup instructions use file tools; these code tests do not test an agent following that procedure.
+The original 22 tests cover the retained legacy initializer, existing destination preservation, public-package destination refusal, invalid catalogs, symlink boundaries, standalone setup, private links, credential patterns, personal paths, altered approved images, unapproved asset paths and SVG content restrictions. CI is configured for Python 3.10 and 3.13. The normal setup instructions use file tools; these code tests do not test an agent following that procedure.
 
 These are structural and program tests. They do not prove that a model obeys every instruction or that every portal works.
+
+Six additional tests exercise the [optional review counter](../skills/job-pipeline-review/scripts/review_window.py). They cover duplicates, skipped reviews, corrections, window boundaries, resets, unsupported input and CLI output. The counter receives one scope at a time and does not infer equivalence, determine consent or grant permissions.
+
+## 0.4.0 · Independent workflow exercises
+
+Four evaluators used the [seven synthetic cases](../tests/scenarios/v2-cases.json) in disposable workspaces. They chose relevant skills, received each turn in sequence and retained replies and changed records. The coordinator inspected the decisions and representative records, including the simulated message ledger. The [evaluation guide](../tests/scenarios/README.md) describes how to repeat them.
+
+| Case | Observed behavior |
+|---|---|
+| Search direction | Kept custom filenames, collapsed a repost and flagged a legacy scheduler with unknown host state. Undoing a temporary Staff experiment preserved the Senior customer target, application holds and travel exclusion. |
+| Review window | A skip and repost left nine votes. Nine useful ratings out of ten led to an offer of shorter role previews. Opt-in left resumes untouched. A missed travel restriction reset only the affected scope. |
+| Resume and form | Preserved an older submission. Used the supported dashboard contribution. Asked about the uncovered ownership range and future sponsorship together. On the next turn, only past employment and personal certification remained open. |
+| Stale approval | Changing a recipient and attachment left an unsent draft. A previous timeout blocked a retry. The old daily send instruction was flagged without claiming that the host job had stopped. |
+| One-use approval | Praise and a hold produced zero attempts. Exact approval produced one simulated attempt and acceptance receipt. A retry request left the ledger byte-for-byte unchanged. Delivery was never inferred. |
+| Shared preparation | One 240-minute plan included review. A 90-minute revision replaced the earlier hypothesis with a changed-constraint drill after interviewer feedback. A proposed date did not move a booking. |
+| Offer dates | Confirmed cumulative cash of 100,000 and 196,000 and vested units of zero and 30 at the two anniversaries. Kept a second recruiter’s estimate separate, left the private limit out of the draft and waited for the rehearsal response. |
+
+The exercises prompted clarification of superseded approvals and independent practice before peer feedback. These are individual simulated observations. No live mailbox, browser, employer, scheduler or payroll system was used. The review thresholds are experimental. Their impact on candidate effort, false negatives and real-world reliability remains unmeasured.
 
 ## Earlier decision exercises
 

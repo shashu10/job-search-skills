@@ -204,7 +204,7 @@ def check(root: Path) -> list[str]:
 
     template = skills / "job-search-setup/assets/workspace"
     for relative in ("AGENTS.md", "gitignore.template", "references/profile.md",
-                     "references/preferences.md", "references/recordkeeping.md", "roles/INDEX.md",
+                     "references/preferences.md", "references/reviews.md", "references/recordkeeping.md", "roles/INDEX.md",
                      "roles/applications.md", "outreach/contacts.md", "resumes/INVENTORY.md",
                      "interviews/INDEX.md", "offers/INDEX.md", "inbox/reviews.md", "schedules/automations.md"):
         if not (template / relative).is_file():

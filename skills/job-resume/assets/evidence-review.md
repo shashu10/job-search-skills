@@ -27,4 +27,11 @@ Keep peer identities and confidential details out of the outward-facing artifact
 - Known limitation or unresolved claim:
 - Inventory entry and intended use:
 
+## What changed for this role
+
+| Change | Before / after | Source or reason | Reviewer decision or unresolved issue |
+|---|---|---|---|
+
+Separate factual changes, emphasis and presentation. Explain new claims and unresolved evidence outside the outward document. A reviewed file and a candidate-approved file can differ. Identify their exact revisions.
+
 Document review does not establish that a file was sent or submitted.

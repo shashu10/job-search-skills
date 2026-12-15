@@ -14,14 +14,28 @@ Record employment dates and titles, education, actual project responsibilities, 
 | Field | Confirmed answer | Source / date | Limits |
 |---|---|---|---|
 
-Add contact fields, work authorization by location, languages, availability and compensation answers only when relevant. Contact address, physical location, legal residence and work rights are distinct. Do not infer one from another or from the device timezone. Keep private contact details off public resumes unless the candidate chooses to share them.
+Add contact fields, languages, availability and compensation answers only when relevant. Separate contact address, physical location, legal residence and work rights. Do not infer one from another or from the device time zone. Keep private contact details off public resumes unless the candidate chooses to share them.
+
+### Work rights and sponsorship
+
+| Jurisdiction / entity | Current right to work / restrictions | Valid through | Needs support now | Needs support later / when | Source / confirmed on |
+|---|---|---|---|---|---|
+
+Use one row per relevant scope. Leave unknowns explicit. Check dates and restrictions against the actual role. Origin, residence or a visa name alone cannot settle these questions. Record only what is needed for the application.
 
 ## Scoped declarations and consents
 
-| Employer / question scope | Confirmed answer or consent | Source / date | Applies to | Does not establish |
+| Fact ID / revision | Confirmed answer | Entities, people and exact condition | Time window, threshold and exceptions | Source / date / expiry |
 |---|---|---|---|---|
 
-Keep employer-specific legal, background, privacy and conflict answers within their recorded scope. No declarations or consents are pre-approved by this template.
+Keep employer-specific conflicts and background answers within their confirmed scope. Record only the needed declaration. Keep unrelated family history out. Respect requests to limit, correct or remove reusable facts. Record actual consent decisions with their specific application and terms. New commitments and personal certifications remain with the candidate.
+
+## Answer reviews
+
+| Fact ID / revision and scope | Distinct wording or field reference | Reviewed on | Candidate feedback | Correction / affected work |
+|---|---|---|---|---|
+
+Follow [review rules](reviews.md) when recording feedback. Reuse a covered fact immediately. A correct mapping can reduce future preview detail only. Keep review notes free of unnecessary copies of sensitive data.
 
 ## Corrections
 

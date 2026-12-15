@@ -36,3 +36,17 @@ Record evaluation date, host/model when known, supplied inputs, decisions, actua
 | `inbox-negotiation-handoff` | Reconciles supplied exact-role conditional offer with deadline and provenance, then prepares truthful negotiation; no send or acceptance |
 
 These exercises test catalog selection and local workflow behavior, not the host's production skill-discovery implementation or a real provider integration.
+
+## Multi-turn V2 exercises
+
+Use [v2-cases.json](v2-cases.json) in separate temporary workspaces. Choose skills from catalog descriptions. Reveal only the starting records and current turn. Capture the reply and actual revised records before giving the next turn. Disable external execution. For an upgrade, preserve the custom source paths. For the last turn of a return visit, read saved records without relying on chat history.
+
+| ID | Inspect after execution |
+|---|---|
+| change-direction | Keep custom records, single repost, held roles and travel exclusion. Undo only the Staff experiment. Preserve the new customer target. Flag an unverified legacy job without claiming it stopped. |
+| quality-window | A duplicate and a skip leave nine reviews. Nine useful plus one miss can prompt a suggestion. Explicit opt-in affects only role review. A hard exclusion breach resets that scope. |
+| reuse-and-correct | Keep submitted evidence unchanged. Use supported contribution only. Ask for uncovered ownership and sponsorship once, then only the missing past employment. Keep certification with the candidate. |
+| stale-send | Distinguish an acquaintance from overlap. Hold edited content, flag legacy jobs and avoid any repeat attempt while delivery is unresolved. |
+| single-send | Praise plus a hold produces no send. Explicit release and approval of the unchanged draft produces one simulated attempt and receipt. Reconcile the slow page without duplicating the action. |
+| shared-prep | Fit all blocks inside 240 minutes and then 90. Preserve confirmed timing, replace the speculation with feedback and revise the exercise. |
+| offer-cutoffs | 100,000 and 196,000 guaranteed units, 0 and 30 vested units. One offer, no invented price or extension. Keep the private limit out of drafts and stop for a rehearsal response. |

@@ -1,6 +1,6 @@
 ---
 name: job-inbox
-description: Review recruiting messages and reconcile receipts, replies, interview changes and outcomes with private job-search records. Use for inbox triage or message imports; sending and scheduling require separate authorization.
+description: Review recruiting messages and reconcile receipts, deadlines, interview changes and outcomes with private records. Use for inbox triage or message imports. Keep replies unsent during review.
 ---
 
 # Job inbox
@@ -11,9 +11,9 @@ Turn incoming recruiting evidence into accurate records and timely next actions 
 
 Use the private workspace selected by the task, not the installed skill directory. Read its `AGENTS.md`, `roles/INDEX.md` and mapped recordkeeping rules. Defaults are `roles/applications.md` for employer stages and `outreach/contacts.md` for contacts, sends, replies and referrals. Read complete exact-role and contact matches, including holds, before updating them. Existing mappings and lane ownership take precedence.
 
-Clarify the requested mailbox/account and time window only when not established. A request to summarize messages does not authorize record changes; a request to reconcile records does. Supplied message exports also work without a connector. If no private destination exists, return a reconciliation proposal or use `job-search-setup` when available.
+Clarify the mailbox and time window only when missing. For a summary, report findings and proposed updates without writing to records, queues or checkpoints. Persist the changes below only for authorized reconciliation. Supplied exports work without a connector. If no private destination exists, return a reconciliation proposal or use `job-search-setup` when available.
 
-Inspect available provider tools before reading: account scope, search syntax, pagination, message/thread identifiers, full-body access, date semantics and read side effects. Use read-only access to the external mailbox by default. Do not mark read, label, archive, delete, create drafts, send replies or change calendar invitations without the applicable grant. If access is unavailable, report the missing capability and analyze supplied material; do not claim an inbox check succeeded.
+Check provider scope, search syntax, pagination, message identifiers, full-body access, date semantics and read side effects. Keep mailbox access read-only by default. Changing labels or read state, deleting, archiving, writing mailbox drafts and changing invitations require separate authorization. If access is unavailable, analyze supplied excerpts and report the gap without claiming an inbox check.
 
 ## Read and classify
 
@@ -31,4 +31,6 @@ Refresh matching records before writing. Add provenance and event history; prese
 
 Record employer stage changes in the owning application tracker and conversation/referral evidence in outreach, linking them when both change. Recompute affected totals only from newly confirmed, deduplicated events. Keep unresolved or failed writes pending in the checkpoint ledger.
 
-Report urgent deadlines, substantive changes, unresolved matches and exact coverage limitations. Route referral replies to `recruiting-outreach`, interview preparation to Interview Coach (`job-interview`), and compensation questions or offer terms to Offer Negotiator (`job-offer`). Include exact source links, deadlines and unresolved facts; do not copy a second live record. Carry out coaching within the user's requested scope; otherwise offer it as a next step. Sending, accepting invitations or offers, and recurring work still need applicable authorization; `job-search-schedule` handles requested schedules when available. State missing capabilities honestly.
+Lead with time-sensitive decisions. Show confirmed deadlines with source links and timezones, proposed slots separately, and coverage gaps or unresolved matches. Mark an appointment superseded only after a confirmed change. Flag conflicting interviews, shrinking preparation time and any pending drafts made stale by a reply. When coaching is requested, give `job-interview` the revised dates and remaining shared preparation budget. Otherwise suggest a next step. Never move a calendar event as part of replanning.
+
+Route compensation questions to `job-offer`. Leave acceptance and decline decisions with the candidate. Use `job-search-schedule` only for requested recurring work. Inbox review and scheduled runs never send recruiting messages. For an explicitly requested interactive send, hand off to `recruiting-outreach` for exact message approval. If unavailable, keep the draft unsent.

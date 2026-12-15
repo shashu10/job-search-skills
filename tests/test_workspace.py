@@ -29,7 +29,8 @@ class WorkspaceTests(unittest.TestCase):
         self.assertEqual(len(list((target / ".agents/skills").glob("*/SKILL.md"))), 10)
         self.assertTrue((target / "references/profile.md").is_file())
         self.assertTrue((target / "roles/applications.md").is_file())
-        for relative in ("interviews/INDEX.md", "offers/INDEX.md", "inbox/reviews.md", "schedules/automations.md"):
+        for relative in ("interviews/INDEX.md", "offers/INDEX.md", "inbox/reviews.md", "schedules/automations.md",
+                         "references/reviews.md"):
             self.assertTrue((target / relative).is_file(), relative)
         self.assertIn("*", (target / ".gitignore").read_text().splitlines())
         self.assertFalse((target / "gitignore.template").exists())

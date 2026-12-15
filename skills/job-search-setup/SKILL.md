@@ -1,41 +1,36 @@
 ---
 name: job-search-setup
-description: Set up a private job-search workspace or connect an existing search to these skills. Use for onboarding and source mapping.
+description: Start or upgrade a private job-search workspace, refine target roles and offer priorities, or undo a change to the search brief. Use for onboarding, changing direction and mapping existing records.
 ---
 
-# Set up a job search
+# Set up or refine a search
 
-Give the search a home, then get to work. Standalone coaching can start from supplied context without a workspace, interview invitation or offer.
+Start from the candidate’s request. Independent interview or negotiation coaching can start immediately without setup. If a workspace already exists, changing direction should take one conversation turn.
 
-## Start with a request
+## Select the workspace
 
-Let users ask naturally:
+Use the chosen private folder outside the public package and installed skills. For a new workspace, copy the [blank workspace](assets/workspace/AGENTS.md) with ordinary file tools. Preserve subfolders, rename `gitignore.template` to `.gitignore`, check each destination and never overwrite existing files. No installation script is required.
 
-- **Find and Apply to Jobs** — `job-research`
-- **Find and Request Referrals** — `recruiting-outreach`
-- **Interview Coach** — `job-interview`
-- **Offer Negotiator** — `job-offer`
+For an existing search, read its instructions first. Map actual paths, owners, connected documents and corrections, even when names differ from the template. Follow the [upgrade guide](references/upgrade.md) when updating an older installation. Keep a single authoritative record for each type of information.
 
-Call supporting skills when needed. Resume tailoring belongs inside the application workflow; users need not manage every handoff.
+## Build a brief the candidate can change
 
-## Choose the workspace
+Read the supplied resume, profile and existing choices. Present what is known in a few lines. Ask only the unanswered parts that matter now, together where useful.
 
-Use the user's chosen private folder, outside the public package and installed skill folders. For an existing search, read its instructions and map its sources. Preserve names, storage services, records and owners; don't create a competing tracker.
+1. What work do you want more or less of? Which roles and levels are you considering or curious about?
+2. What would make an offer worth taking? Separate essentials from tradeoffs across location, working language, work rights, flexibility, pay, stability and growth.
+3. When would you like an offer, when could you start and how much time can you spend each week? Account for booked rounds and a tighter budget before a specific deadline.
 
-For a new search, use ordinary file tools to copy the [blank workspace](assets/workspace/AGENTS.md) from `assets/workspace/` into that folder, preserving subfolders. Rename `gitignore.template` to `.gitignore`. Check destination paths first; never overwrite existing files. No installation script is required.
+If timing is open, offer a movable 12-week planning horizon. Label it a starting assumption. Keep interview dates, search duration and start dates separate. Do not convert a suggestion into a deadline. Leave optional unknowns open. Collect sensitive declarations only when relevant to an authorized form. Never infer work rights from origin, residence or timezone.
 
-## Learn what matters
+Save sourced facts and corrections in the mapped profile. In [preferences](assets/workspace/references/preferences.md) distinguish hard constraints, ranked preferences, time-limited experiments and open questions. Use the candidate’s actual words for tradeoffs. Show the resulting brief and one decision it changes. Do not require a complete questionnaire before a useful result.
 
-Reuse the resume and confirmed answers. Ask only for missing targets, level, locations/work rights, working languages, constraints and immediate priorities. Optional unknowns can wait. Collect sensitive identifiers or legal declarations only when an authorized application needs them.
+## Apply a revision
 
-Keep sourced, dated facts and corrections in `references/profile.md`; keep choices and workflow limits in `references/preferences.md`. Confirm the scheduling timezone when needed. Don't infer work rights from residence or timezone, or generalize an employer-specific declaration. Leave permissions unset unless granted.
+For a correction, experiment or reversal, use the [preference change procedure](assets/workspace/references/preferences.md#changing-direction). Give the before and after, affected recommendations and remaining holds. Keep earlier decisions and evidence. Carry forward compatible reviews only. Load [review rules](assets/workspace/references/reviews.md) when changing review preferences or judging eligibility.
 
-## Keep one source for each thing
+## Continue the request
 
-Adapt the private `AGENTS.md` to map installed skills and sources. The template routes all ten skills; load only what's needed. Follow [recordkeeping](assets/workspace/references/recordkeeping.md) when choosing fields and owners.
+Keep skill routing in the private workspace and apply [recordkeeping rules](assets/workspace/references/recordkeeping.md). Verify mappings and preserve submitted materials. No additional trackers are needed for feedback.
 
-Start with one application tracker and one outreach record. Keep shortlist choices separate from employer stages; “pursue” alone doesn't authorize submission. Reuse valid grants within scope. Add separate lanes only when needed, with clear ownership.
-
-Reuse resume templates and inventory; preserve submitted versions and receipts. Interview, offer, inbox and schedule notes support the live records. Leave unused templates blank. Dashboards read these sources rather than duplicating stages.
-
-Check links, ownership and corrections, then report what's ready and the next useful action. Keep personal data out of the distributable package. Setup sends no messages, submits no applications and schedules nothing.
+When asked to continue, route a search to `job-research`, introductions to `recruiting-outreach`, practice to `job-interview` and compensation to `job-offer`. Use supplied snapshots when search access is absent. Setup alone never starts schedules, applies or sends. Finish with the brief, any material gap and the next useful step.

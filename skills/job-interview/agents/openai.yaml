@@ -1,4 +1,4 @@
 interface:
   display_name: "Interview Coach"
-  short_description: "Ask questions, review solutions and practice interviews"
-  default_prompt: "Use $job-interview as my Interview Coach to work through the question, solution, career story or interview preparation I bring."
+  short_description: "Plan practice, rehearse interviews and learn from feedback"
+  default_prompt: "Use $job-interview to plan my next practice session around my available time, trusted sources and feedback from earlier rounds."

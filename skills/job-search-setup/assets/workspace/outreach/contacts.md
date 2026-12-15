@@ -7,9 +7,27 @@ No contacts or sending permissions recorded yet. This is the sole live outreach 
 | Company / contact | Verified role / location / source / date | Linked role or process | Current outreach state | Next action |
 |---|---|---|---|---|
 
-## Authorizations and conversations
+## Network prompts and reviews
 
-For each company/contact, retain the applicable user's sending or registration grant, recipients, channel, scope, date and any spending/fee limits. Save the draft and actual sent text or evidence link, send/reply dates, delivery failures, referral/agency routing and follow-up decisions. Update immediately after an action, including user-reported actions with that provenance. A draft is not a send; an introduction is not a confirmed referral.
+Record useful prior-team or alumni suggestions, when a network was last discussed, confirmed relationships and contact limits. Distinguish possible introductions from confirmed acquaintances. Store only necessary details. A shared employer does not establish a relationship.
+
+| Person ID / revision | Purpose / scope | Source revision | Reviewed on | Useful / missed / skipped | Reason / applies to | Next decision |
+|---|---|---|---|---|---|---|
+
+Keep review mode and sample position in [preferences](../references/preferences.md). Apply the [review rules](../references/reviews.md) and count a person once across channels. A rating never authorizes contact.
+
+## Message approvals and attempts
+
+Keep exact draft snapshots or private evidence links. Preserve replaced versions as history. Each revision needs explicit candidate authorization before sending. Any change invalidates approval. Recurring runs may only prepare drafts.
+
+| Message ID / revision | Account / channel / thread | To / CC / BCC or public audience | Subject / full body / attachment version links | Approval source / date / hold | Attempt / result / evidence / next action |
+|---|---|---|---|---|---|
+
+Distinguish a draft, approved unsent message, unresolved attempt, verified send, delivery failure and reply. Check unresolved attempts before any retry. A verified send consumes the approval.
+
+## Conversations and registrations
+
+For each company/contact, link the message record and any separate registration grant, scope, date and spending limits. Save reply dates, routing and follow-up decisions. Update immediately after each action, including user-reported actions with that provenance.
 
 Retain relationship type, outbound/inbound origin, request intent, originating contact/introduction chain and exact-role linkage when known. Separate referral offers, completed formal referrals and employer progression. A prior relationship needs evidence; ambiguous aliases remain unresolved. Helpful offers unused because another route exists are not rejections. Keep raw replies distinct from outcomes credited to the originating contact when calculating conversion.
 

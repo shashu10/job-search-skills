@@ -1,11 +1,11 @@
 ---
 name: job-pipeline-review
-description: Summarize job-search progress and next steps, or reconcile full application, interview and outreach statistics on request. Use for status, pending work, timelines and pipeline reviews; default to a concise update.
+description: Summarize job-search progress, deadlines, review counts and next steps. Use for pending work, interview timelines, workload, eligibility for lighter previews and requested application or outreach statistics.
 ---
 
 # Job pipeline review
 
-Explain what the search has achieved and which next action deserves effort. A quick, reliable summary is the default; detailed audits, timelines and conversion analysis are for requests that need them.
+Default to the next useful action. For planning, review settings or workload, read [timeline and feedback](references/timeline.md).
 
 ## Locate the evidence
 
@@ -25,7 +25,7 @@ State source coverage and as-of date. Today's date does not establish that the i
 
 ## Explain and recommend
 
-For a quick update, give a dated snapshot of supported application, active interview and outcome counts, the processes needing attention, and one highest-priority next step with up to two additional actions when useful. A narrow question needs only its relevant metrics. Name who acts next and any verified deadline with timezone. Separate agent work already authorized, user decisions and employer waits. An elapsed appointment without an outcome calls for confirmation, not assumed completion.
+Lead with up to three actions ordered by verified deadline and impact. Link each to its record, identify the owner, time zone and any dependency. Separate employer waits, pending reviews and authorized work. Add dated supported counts when relevant. An elapsed appointment needs evidence of completion. For “what changed?” show the consequence of the latest feedback or schedule change, not the entire history.
 
 For a full breakdown, statistics or conversion analysis, read [counting and attribution](references/counting.md). Reconcile mutually exclusive current stages against underlying records; include completed rounds and outreach/referrals when requested and supported. Show the earliest verified application separately from preparation start when explaining a timeline. Keep invitations, completed rounds and confirmed advancement distinct. Reconciliation work can be thorough even when the final answer stays brief.
 
@@ -33,4 +33,4 @@ For requested benchmarks or hiring odds, consult current primary research with p
 
 If browsing is unavailable or excluded, say so and assess the supplied evidence without inventing current benchmarks.
 
-Recommend effort based on active deadlines, advancing interviews and qualified opportunities. Label suggested time allocations as judgment, not success probabilities. Return the review in chat by default; do not create another live ledger, change queues, or schedule monitoring merely to report status. Existing dashboards are views of canonical records. Correct authorized records with provenance rather than silently rewriting history, and disclose an unresolved reconciliation gap. When the current task also requests action, continue through the applicable workflow within existing authorization.
+Use one shared time budget across overlapping interviews. Show when a proposed plan exceeds it. Return the review in chat by default; do not create another live ledger, change queues, or schedule monitoring merely to report status. Existing dashboards are views of canonical records. Correct authorized records with provenance rather than silently rewriting history, and disclose an unresolved reconciliation gap. When the current task also requests action, continue through the applicable workflow within existing authorization.

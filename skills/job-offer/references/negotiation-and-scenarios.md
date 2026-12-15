@@ -1,30 +1,44 @@
 # Negotiation and compensation scenarios
 
-Load for negotiation planning or rehearsal, or a comparison requiring timing, living costs or equity scenarios. Use only the parts relevant to the request.
+Use the sections relevant to the decision. Keep a simple recruiter reply short.
 
-## Plan an actual conversation
+## Calibrate a request
 
-Establish the stage and counterpart: an early recruiter salary question, a package discussion, a written offer or a revised offer. Separate the candidate's desired outcome, privately stated minimum and real alternative if no agreement is reached. Missing values can remain unknown. A private constraint is planning context, not permission to disclose it in a draft.
+Identify who supplied each term and when. Capture currency, amount, period, base or total, location, role scope, seniority, employer type and any conditions. Retain each version. If a new figure has a different currency, time period or component, restate both on a comparable basis before calling it an increase.
 
-Identify the few terms that matter: role/level, base, guaranteed pay, sign-on, equity, review timing, start date, relocation, flexibility or other stated priorities. Use evidence relevant to the request, such as responsibilities, confirmed experience, current market sources and actual alternatives. Avoid invented leverage, unsupported entitlement and guarantees that a tactic will succeed.
+- **Market evidence.** Cite the underlying source, date, relevant sample and gaps. Check whether figures measure advertised ranges, self-reported pay or actual offers. Separate guarantees from targets. A geographic average, an unsupported midpoint or the candidate's initial guess cannot establish the employer's budget.
+- **Employer evidence.** Distinguish a published band, recruiter guidance, a verbal offer and written terms. Confirm whether an apparent change is conditional on approval, another level or an acceptance commitment. Label missing terms and preserve conflicting evidence until clarified.
+- **Candidate preference.** Distinguish the target, private minimum and actual alternative if the negotiation ends. A target can exceed a benchmark. Label it as an ask and explain the supporting scope, experience or opportunity cost.
 
-Build a specific ask, its rationale and a useful fallback. Distinguish a request for information from a counteroffer or commitment. Preserve the actual response deadline; an extension can be requested but is not granted until confirmed. Consider which clarification is needed before proposing numbers, and whether the candidate prefers to ask for the employer's range first.
+When evidence is thin, help ask, “What range has been approved for this level, and which parts are flexible?” If a human review would help, draft a candidate-reviewable brief with the market, responsibilities, anonymized terms the candidate chose to share, prior response and one question for a local recruiter or coach. Keep the brief unsent. Treat returned advice as attributed judgment and revisit the proposed ask.
 
-For rehearsal, play the counterpart one turn at a time unless the user requests a full script. Let the candidate respond, then identify what was clear, what was unsupported and what they inadvertently revealed or committed to. Try a different response or objection and let them retry. Label simulated employer reactions as hypothetical. An effective rehearsal does not predict how the actual employer will respond.
+## Practice the conversation
 
-## Compare time periods honestly
+1. Identify what matters most. Choose a specific, ambitious ask and a fallback such as a different mix of cash, equity, start date or scope. The strongest comparable offer may inform the request if it exists. Check conditions, expiry and comparability first. Never invent an offer or reveal another employer's terms without the candidate's permission.
+2. If there is only one offer, compare accepting on its merits, requesting a specific extension and walking away. Include the candidate's stability needs and what happens if no further offer arrives. Keep the actual deadline in force. Never promise acceptance to secure a change unless the candidate has made that decision.
+3. Rehearse one turn at a time unless a full script was requested. Use realistic pressure, such as “If we improve the package, can you commit today?” Wait for the candidate's answer. Flag unsupported claims, accidental disclosure and commitments. Let them retry, ask for time or practice a respectful decline. Simulated reactions are hypothetical.
 
-Choose the comparison horizon and currency. For 12- or 24-month scenarios, use a common reference date and show differences in actual start dates. Distinguish a comparable full employment year from cash received during a particular calendar period.
+## Compare cash on matching dates
 
-Record each input's source, date, units, status and payment timing. Useful calculations, when inputs support them, include:
+Use a common reference date and currency. State conversion source and date. Preserve actual start dates and distinguish full employment years from calendar periods. For each requested horizon, show inputs, formula and result.
 
-- Fixed cash received over the horizon = payable base during employed periods + guaranteed payments due in the horizon + applicable one-time payments. Show repayment exposure separately.
-- Variable cash = a separately labelled payout assumption applied to the actual bonus or commission terms, eligibility and payment dates. Targets are not guarantees.
-- Known cost difference = documented relocation costs + housing and other user-selected recurring cost differences over the same period, minus employer reimbursements actually expected under their terms. Show reimbursable costs and reimbursement timing separately when cash timing matters.
-- Cash after estimated costs = cash receipts minus selected costs; label it as gross before taxes unless candidate-specific tax inputs are available and verified. It is not a complete savings forecast when expenses are missing.
+- Guaranteed receipts are payable base over the employed period plus guaranteed and one-time payments due by the cutoff. Report first-year and recurring pay separately. Identify sign-on repayment exposure at departure.
+- Show variable pay separately using eligibility, assumed payout and payment dates. Never double a first-year total to estimate two years.
+- For requested living-cost comparisons, subtract documented moving and recurring costs, crediting applicable reimbursements once. Confirm timing. Avoid counting the same allowance as income and reduced spending. Label results before tax unless appropriate tax inputs are verified. State what expenses the comparison omits.
+- Check totals against the underlying payment schedule. Show benefits, work authorization support, probation, notice and restrictive terms separately where relevant. Unknowns stay visible.
 
-Do not mechanically double year-one pay for a 24-month result: one-time payments, vesting cliffs, raises, benefits and repayment conditions may differ. Avoid counting a housing allowance both as income and a second reduction of housing costs. Do not include a relocation reimbursement without its associated cost when comparing net relocation effects.
+## Build a vesting calendar
 
-For equity, identify the instrument, grant units or value basis, vesting schedule, exercise/strike price where applicable, expiry and liquidity restrictions. Separate vested units from realizable cash. Show downside/base/upside assumptions and their source; private-company valuation does not promise a sale price. Do not add speculative equity values to money available for rent or relocation.
+Identify the instrument, units or grant-value basis, award and vesting start dates, cliff, tranche dates, conditions, expiry, exercise terms, dilution assumptions and sale restrictions. Use the terms that apply on departure. Show a missing start date or ambiguous service condition as unresolved.
 
-Show explicit unknowns and conditional ranges instead of invented precision. Verify arithmetic. When priorities or assumptions drive a ranking, vary the ones that could realistically reverse it. Do not require a detailed financial model for a simple salary reply.
+For each 12-month, 24-month or custom cutoff, sum only eligible tranches whose vesting events have occurred by that point. Confirm whether service through the vest date is required and what a same-day departure means. If uncertain, show both outcomes. Never count the full grant and its component tranches together.
+
+**Example.** With employment starting 1 March 2030 and the first 80 units vesting 15 March 2031, the first anniversary has zero vested units. If the only subsequent tranche is 80 units on 15 March 2032, the second anniversary has 80 units, assuming continuous service. A nominal annual average would obscure both dates.
+
+For private equity, separate vested units, exercisable units, indicative paper value and possible sale proceeds. Show downside, flat and upside inputs with the source or assumption and applicable strike costs. Include a no-liquidity case. If a defensible common-share price is missing, show units and formulas or clearly marked hypothetical inputs. Company valuation and preferred financing prices do not establish employee sale proceeds. Keep modeled values out of guaranteed cash.
+
+## Compare the work as well as the package
+
+Ask what the candidate wants to learn over the next two years. Compare a typical week, manager support, decision authority, customer exposure, technical growth, hours, travel, location and stability. Distinguish promises and employee accounts from confirmed terms. Suggest one question that could resolve the most consequential uncertainty.
+
+Start with hard constraints. If the candidate wants a score, let them choose the weights, keep scales comparable and show how moving a small amount of weight between two priorities affects the ranking. Without weights, show conditional choices. Give the strongest case against the leading option and what evidence would change it.
